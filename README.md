@@ -120,6 +120,14 @@ A free fake REST API used for testing and learning.
 - [x] Configuration management
 - [x] HTML reporting
 
+
+Ensure the features section mentions:
+- GET, POST, PUT, PATCH and DELETE.
+- Positive and negative testing.
+- Pytest fixtures and parametrization.
+- Reusable API client.
+- HTML test reports.
+
 ## Author
 
 Nandha
