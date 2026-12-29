@@ -1,0 +1,17 @@
+[
+    {
+        "firstName": "Nandha",
+        "age": 21,
+        "email": "nandha1@example.com"
+    },
+    {
+        "firstName": "Arun",
+        "age": 25,
+        "email": "arun@example.com"
+    },
+    {
+        "firstName": "Kumar",
+        "age": 30,
+        "email": "kumar@example.com"
+    }
+]
