@@ -1,0 +1,155 @@
+2026-12-30 20:58:53,421 - INFO - API request successful
+2026-12-30 20:58:53,421 - WARNING - API response took longer than expected
+2026-12-30 20:58:53,421 - ERROR - API request failed
+2027-01-01 19:41:54,752 - ERROR - API request Timed out
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+    ...<2 lines>...
+    ) from e
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='dummyjson.com', port=443) at 0x1d86d3ec1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.001)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\util\retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x1d86d3ec1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.001)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\exception_practice.py", line 6, in <module>
+    response = requests.get(url,timeout=0.001)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\adapters.py", line 717, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x1d86d3ec1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.001)'))
+2027-01-01 19:43:28,545 - ERROR - API request Timed out
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\util\connection.py", line 85, in create_connection
+    raise err
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\util\connection.py", line 73, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+    ...<2 lines>...
+    ) from e
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='dummyjson.com', port=443) at 0x2b99c1fc1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.01)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\urllib3\util\retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x2b99c1fc1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.01)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\exception_practice.py", line 6, in <module>
+    response = requests.get(url,timeout=0.01)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\adapters.py", line 717, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x2b99c1fc1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.01)'))
