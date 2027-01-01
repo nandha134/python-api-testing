@@ -153,3 +153,55 @@ Traceback (most recent call last):
   File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\adapters.py", line 717, in send
     raise ConnectTimeout(e, request=request)
 requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x2b99c1fc1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.01)'))
+2027-01-01 20:10:46,227- INFO-The Error is:HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x223a79ec1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.01)'))
+2027-01-01 20:11:16,400- INFO-The Error is:HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x2422f53c1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.01)'))
+2027-01-01 20:11:32,750- INFO-The Error is:HTTPSConnectionPool(host='dummyjson.com', port=443): Max retries exceeded with url: /users (Caused by ConnectTimeoutError(<HTTPSConnection(host='dummyjson.com', port=443) at 0x24b652cc1a0>, 'Connection to dummyjson.com timed out. (connect timeout=0.001)'))
+2027-01-01 20:12:32,110- INFO-https://dummyjson.com/get/500,method=get
+2027-01-01 20:12:32,178- INFO-The Error is:404 Client Error: Not Found for url: https://dummyjson.com/get/500
+2027-01-01 20:13:17,179- INFO-https://dummyjson.com/get/500,method=get
+2027-01-01 20:13:17,180- INFO-response code:,404
+2027-01-01 20:13:17,180- INFO-The Error is:404 Client Error: Not Found for url: https://dummyjson.com/get/500
+2027-01-01 20:14:00,590- INFO-https://httpbin.org/status/500,method=get
+2027-01-01 20:14:00,590- INFO-response code:,500
+2027-01-01 20:14:00,591- INFO-The Error is:500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+2027-01-01 20:16:29,347- INFO-https://httpbin.org/status/500,method=get
+2027-01-01 20:16:29,347- INFO-response code:,500
+2027-01-01 20:16:29,348- ERROR-The Error is:500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\api_logging.py", line 9, in <module>
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+2027-01-01 20:19:14,830- INFO-sending request tohttps://httpbin.org/status/500,method=get
+2027-01-01 20:19:15,872- INFO-response code:,500,response time:,<built-in method total_seconds of datetime.timedelta object at 0x00000147CEF239C0>
+2027-01-01 20:19:15,873- ERROR-The Error is:500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\api_logging.py", line 10, in <module>
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+2027-01-01 20:20:05,107- INFO-sending request tohttps://httpbin.org/status/500,method=get
+2027-01-01 20:20:06,037- INFO-response code:,500,response time:,0.927427
+2027-01-01 20:20:06,038- ERROR-The Error is:500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\api_logging.py", line 10, in <module>
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+2027-01-01 20:21:16,437- INFO-sending request tohttps://httpbin.org/status/500,method=get
+2027-01-01 20:21:17,352- INFO-response code:,500,response time:,0.911863
+2027-01-01 20:21:17,353- ERROR-The Error is:500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+Traceback (most recent call last):
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\api_logging.py", line 10, in <module>
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\nandh\Desktop\Learnings\API Testing\venv\Lib\site-packages\requests\models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://httpbin.org/status/500
+2027-01-01 20:21:17,406- INFO-process complete
